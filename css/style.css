@@ -1,0 +1,341 @@
+body{
+    background-color: rgb(248, 248, 248);
+    box-sizing: border-box;
+    height: 1000px;
+}
+/* navbar section */
+nav{
+    backdrop-filter: blur(25px);
+    background-color: #00da62 !important;
+}
+nav i.navbar-brand{
+    color: white !important;
+    background-color: rgb(70, 43, 226);
+    box-sizing: border-box;
+    padding-inline: 22px;
+    height: 45px;
+    font-size: 20px !important;
+}
+.navbar .navbar-nav .fw-bold span{
+    color: blueviolet;
+}
+form button i{
+    font-size: 10px !important;
+}
+nav p{
+    font-size: 12px !important;
+}
+nav form img{
+    width: 40px;
+    height: 40px;
+}
+nav .navbar-toggler{
+    font-size: 16px !important;
+}
+nav .navbar-toggler:focus{
+    box-shadow: none !important;
+}
+nav button{
+    border: none !important;
+}
+nav form{
+    width: fit-content;
+}
+nav form section span{
+    font-size: 14px;
+}
+nav form button{
+    background-image: linear-gradient(to left,rgb(70, 43, 226), blueviolet) !important;
+    /* background-color: rgb(70, 43, 226) !important; */
+    transform: translate(0px,0px);
+    transition: 0.3s !important;
+}
+nav form button:hover{
+    transform: translate(0px,-3px);
+    box-shadow: 1px 2px 10px black;
+}
+nav form section{
+    padding: 8px;
+    transition: 0.1s;
+    border-radius: 10px;
+}
+nav form section:hover{
+    cursor: pointer;
+    color: rgb(73, 73, 73) !important;
+    background-color: rgb(235, 235, 235);
+    border-radius: 10px;
+    padding: 8px
+}
+.modal-header .btn-close{
+    font-size: 12px !important;
+    margin-right: 10px !important;
+}
+.modal-header .btn-close:hover{
+    background-color: rgb(233, 233, 233) !important;
+}
+.modal i.fa-solid.fa-user{
+    height: 90px;
+    width: 90px;
+    font-size: 28px;
+}
+label.custom-photo-btn{
+    background-color: rgb(236, 244, 247);
+}
+label.custom-photo-btn:hover{
+    cursor: pointer;
+    background-color: rgb(221, 240, 247);
+}
+.modal .modal-content{
+    max-height: 580px !important;
+    overflow-y: scroll;
+}
+.modal .save{
+    background-color: rgb(148, 79, 212);
+    color: white;
+}
+.modal button.save:focus{
+    background-color: rgb(148, 79, 212);
+    border: none;
+    color: white;
+}
+.modal button.btn-secondary{
+    background-color: rgb(158, 158, 158);
+    border-color: rgb(158, 158, 158);
+}
+.modal button.btn-secondary:hover{
+    background-color: rgb(136, 136, 136);
+    border-color: rgb(136, 136, 136);
+}
+.modal button.save:hover{
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.199);
+}
+.modal input, .modal select{
+    background-color: rgba(235, 235, 235, 0.507);
+    padding-inline: 10px !important;
+}
+/* inner section */
+.inner{
+    padding-top: 72px;
+}
+.inner .row i.d-flex{
+    height: 45px;
+    width: 45px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 255, 0.274);
+}
+.inner .row .data:hover{
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.322);
+}
+.inner .row i.fa-search{
+    left: 12px;
+    bottom: 12px;
+    color: rgb(216, 216, 216);
+}
+.inner .row .col-8 ::placeholder{
+    color: rgb(216, 216, 216);
+}
+.inner .row p{
+    font-size: 12px;
+    color: rgb(155, 155, 155) !important;
+    font-weight: 500 !important;
+}
+.form-control:focus{
+    border-color: blueviolet !important;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, .25) !important;
+}
+/* .inner .row .col-8{
+    min-height: 500px;
+} */
+.inner .row .left .style{
+    min-height: 350px;
+}
+.inner .row .left .style i{
+    background-color: rgb(238, 238, 238);
+    color: rgb(165, 165, 165);
+    font-size: 30px;
+    padding: 35px;
+}
+.inner .row .right .bg-white .yet{
+    min-height: 100px;
+}
+.inner p.text-black{
+    color: black !important;
+}
+.inner .row .bg-white .number{
+    font-size: 12px !important;
+    color: rgb(184, 184, 184);
+}
+.inner .row .stick{
+    top: 80px;
+}
+.inner .row .fav{
+    font-size: 14px !important;
+    width: 35px !important;
+    height: 35px !important;
+}
+/* card part */
+.contact-card{
+    transition: 0.3s;
+}
+.contact-card:hover{
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.137) !important;
+}
+.contact-card {
+  border-radius: 20px !important;
+  background-color: white;
+}
+.avatar {
+  width: 55px;
+  height: 55px; 
+}
+.card-footer{
+    border-top: 1px solid rgba(179, 179, 179, 0.062);
+    background-color: rgba(238, 238, 238, 0.493);
+}
+.fit-size {
+  width: 22px;
+  height: 22px;
+}
+.size {
+  font-size: 8px;
+}
+.star{
+    left: 100%;
+    top: 0;
+}
+.heart{
+    left: 100%;
+    top: 90%;
+}
+.phone-icon-box {
+  width: 26px;
+  height: 26px;
+  background-color: hsl(216, 100%, 95%);
+}
+.fs-size {
+  font-size: 10px;
+}
+.fs-size2 {
+  font-size: 12px;
+}
+.bg-danger-light {
+  background-color: hsl(348, 100%, 97%) !important;
+}
+.bg-star {
+  background-color: hsl(46, 100%, 95%) !important;
+}
+.bg-star:hover {
+  filter: brightness(0.95);
+  cursor: pointer;
+}
+.card-footer a{
+    text-decoration: none;
+}
+.on-hover{
+    background-color: transparent;
+}
+.on-hover:hover{
+    cursor: pointer;
+    color: rgb(95, 95, 95) !important;
+    background-color: rgba(182, 182, 182, 0.267);
+    border-radius: 8px;
+}
+.hover-star:hover{
+    background-color: rgba(255, 255, 0, 0.178) !important;
+}
+.reg-hov:hover{
+    background-color: rgba(221, 221, 221, 0.233) !important;
+    border-radius: 8px;
+}
+.reg-star:hover{
+     color: rgb(255, 238, 0) !important;
+}
+.reg-heart:hover{
+    color: rgb(255, 0, 85) !important;
+}
+.hover-heart:hover{
+    background-color: rgba(202, 30, 59, 0.144) !important;
+}
+.hover-pen:hover{
+    color: rgb(59, 82, 211) !important;
+    /* background-color: rgba(202, 30, 59, 0.144) !important; */
+    
+}
+.hover-trash:hover{
+    color: rgb(226, 38, 38) !important;
+}
+.phone-style {
+  width: 40px;
+  height: 40px;
+  background-color: hsl(145, 52%, 94%);
+  transition: all 0.2s ease;
+}
+.phone-style:hover {
+  background-color: hsl(147, 52%, 87%);
+}
+.btn-icon:hover {
+  color: hsl(210, 11%, 15%) !important;
+}
+.mail-color{
+    background-color: rgba(173, 216, 230, 0.301) !important;
+    color: rgb(137, 43, 226) !important;
+}
+.location-color{
+    background-color: rgba(144, 238, 144, 0.432) !important;
+    color: rgba(0, 128, 0, 0.801) !important;
+}
+.icons-size{
+    font-size: 12px !important;
+    font-weight: 700 !important;
+}
+.mail-hover:hover i{
+    color: yellow !important;
+    background-color: #d0f7e041 !important;
+}
+/* fav part */  
+.mini-contact-card {
+  border-radius: 16px !important;
+  background-color: #ffffff;
+}
+.avatar-box {
+  width: 40px;
+  height: 40px;
+  background-color: #ff0055;
+  border-radius: 14px;
+  font-family: sans-serif;
+  font-size: 16px !important;
+}
+.fav-emerg{
+    background-color: rgba(230, 230, 230, 0.185);
+}
+.fav-emerg:hover{
+    cursor: pointer;
+    background-color: rgba(250, 235, 215, 0.39);
+}
+.fav-emerg2:hover{
+    background-color: rgba(253, 188, 197, 0.164);
+}
+.btn-call1 {
+  width: 35px;
+  height: 35px;
+  background-color: #d0f7e0;
+  border-radius: 12px;
+  transition: background-color 0.2s;
+}
+.fav-emerg:hover .btn-call1 {
+  background-color: #00da62;
+}
+.fav-emerg:hover .fa-phone.text-success{
+    color: white !important;
+}
+.btn-call2 {
+  background-color: #f7e6e6 !important;
+}
+.fav-emerg:hover .btn-call2 {
+  background-color: #da0000c5 !important;
+}
+.btn-call2 i{
+    color: #ff0055 !important;
+}
+
+
+
